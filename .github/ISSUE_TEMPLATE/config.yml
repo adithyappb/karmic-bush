@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Discussions
+    url: https://github.com/karmicbush/karmicbush/discussions
+    about: Ideas, questions, and general conversation.
+  - name: Security
+    url: https://github.com/karmicbush/karmicbush/security/advisories/new
+    about: Report a security vulnerability privately.

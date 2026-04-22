@@ -1,0 +1,36 @@
+name: Historical accuracy
+description: Report incorrect dates, locations, names, or framings in the dataset.
+title: "[accuracy]: "
+labels: [accuracy, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        KarmicBush treats historical accuracy as a first-class contribution. Thank you for filing this.
+  - type: input
+    id: where
+    attributes:
+      label: Where is the inaccuracy?
+      description: File path, civilization id, or event id.
+      placeholder: "src/data/civilizations.ts → id: 'rome' → keyEvents[2]"
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: What does the dataset currently say?
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What should it say, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Peer-reviewed work, primary sources, or recognized historians. Wikipedia is a starting point, not an endpoint.
+    validations:
+      required: true

@@ -1,0 +1,44 @@
+name: Research / falsify a Law
+description: Propose evidence that refines, strengthens, or falsifies one of the Six Laws.
+title: "[research]: "
+labels: [research, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The Six Laws are testable. Where the record contradicts, the theory updates. This template is for that kind of contribution.
+  - type: dropdown
+    id: law
+    attributes:
+      label: Which Law does this touch?
+      options:
+        - "I — Structural Karma"
+        - "II — Stochastic Branching"
+        - "III — Cultural Response"
+        - "IV — Karmic Debt"
+        - "V — Cyclical Renewal"
+        - "VI — Falsifiability"
+        - "Cross-cutting / new law"
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Claim
+      description: In one or two sentences, what do you want to argue?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Sources, datasets, case studies. Cite generously.
+    validations:
+      required: true
+  - type: textarea
+    id: counterfactual
+    attributes:
+      label: Counterfactual / falsifiability
+      description: What observation would prove you wrong?
+    validations:
+      required: true

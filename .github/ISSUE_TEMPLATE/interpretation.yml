@@ -1,0 +1,52 @@
+name: 🪞 Dual-Lens Interpretation
+description: Propose a karmic / bush / synthesis reading of a historical event
+title: "[event] "
+labels: ["data", "interpretation"]
+body:
+  - type: input
+    id: event
+    attributes:
+      label: Event title
+      placeholder: e.g., Fall of Constantinople (1453)
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: Year(s)
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Factual summary
+      description: A neutral, sourced description of what happened.
+    validations:
+      required: true
+  - type: textarea
+    id: karmic
+    attributes:
+      label: Karmic interpretation (AP — Axis of Purpose)
+      description: What structural causes, accumulated debts, or moral consequences shaped the outcome?
+    validations:
+      required: true
+  - type: textarea
+    id: bush
+    attributes:
+      label: Bush interpretation (AS — Axis of Surprise)
+      description: What contingencies, individual choices, accidents of geography or timing shaped the outcome?
+    validations:
+      required: true
+  - type: textarea
+    id: synthesis
+    attributes:
+      label: Synthesis (AP × AS)
+      description: How do karma (purpose) and chance (surprise) combine here?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+    validations:
+      required: true

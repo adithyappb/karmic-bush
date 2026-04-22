@@ -1,0 +1,76 @@
+name: 🏛️ Add a Civilization
+description: Propose a new civilization for the dataset
+title: "[civ] "
+labels: ["data", "civilization", "good first issue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for expanding humanity's living memory. Please fill in as much as you can — a maintainer can help with the rest.
+  - type: input
+    id: name
+    attributes:
+      label: Civilization name
+      placeholder: e.g., Kingdom of Aksum
+    validations:
+      required: true
+  - type: input
+    id: region
+    attributes:
+      label: Region (modern geography)
+      placeholder: e.g., Modern Ethiopia / Eritrea
+    validations:
+      required: true
+  - type: input
+    id: era
+    attributes:
+      label: Era (start – end)
+      placeholder: e.g., 100 CE – 940 CE
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: One-paragraph summary
+      description: What was this civilization, and why does it matter?
+    validations:
+      required: true
+  - type: textarea
+    id: strengths
+    attributes:
+      label: Dharmic strengths
+      placeholder: |
+        - Indian Ocean trade mastery
+        - Early Christianity adoption
+        - Ge'ez script
+    validations:
+      required: true
+  - type: textarea
+    id: imbalances
+    attributes:
+      label: Structural imbalances
+      placeholder: |
+        - Deforestation
+        - Trade route dependence
+    validations:
+      required: true
+  - type: textarea
+    id: shocks
+    attributes:
+      label: Random shocks (if known)
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Citations for the claims above. Books, peer-reviewed articles, primary sources preferred.
+    validations:
+      required: true
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Confirm
+      options:
+        - label: I have read the [CONTRIBUTING guide](../CONTRIBUTING.md) and editorial standards.
+          required: true
+        - label: I will write or help write karmic + bush + synthesis interpretations for at least one event.
+          required: true
